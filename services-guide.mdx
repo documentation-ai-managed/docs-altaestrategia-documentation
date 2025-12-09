@@ -1,0 +1,134 @@
+---
+title: Our Consulting Services
+description: Detailed explanation of Alta Estrategia's key offerings, including sales analysis, withdrawal strategies, and tracking systems to identify improvements and develop sales plans.
+---
+
+## Overview
+
+Alta Estrategia partners with your business to deliver strategic consultancy, training, and commercial coaching. You gain detailed sales analysis, withdrawal strategies, and robust tracking systems. These services help you pinpoint improvement areas and craft effective sales plans tailored to your needs.
+
+<Columns cols={3}>
+  <Card title="Sales Analysis" icon="bar-chart-3" href="#sales-analysis">
+    Identify bottlenecks in your sales pipeline with data-driven insights.
+  </Card>
+  <Card title="Training Programs" icon="graduation-cap" href="#training-programs">
+    Equip your commercial teams with proven skills and techniques.
+  </Card>
+  <Card title="Commercial Coaching" icon="users" href="#commercial-coaching">
+    Implement tracking systems for sustained performance growth.
+  </Card>
+</Columns>
+
+## Sales Analysis
+
+You start with our comprehensive sales analysis to uncover hidden opportunities. We examine your sales data, customer interactions, and pipeline metrics to reveal strengths and weaknesses.
+
+### How Sales Analysis Works
+
+<Steps>
+  <Step title="Data Collection" icon="database">
+    Gather your sales records, CRM exports, and performance reports.
+  </Step>
+  <Step title="Deep Dive Analysis" icon="search">
+    Apply statistical models to detect patterns and anomalies.
+  </Step>
+  <Step title="Actionable Insights" icon="lightbulb">
+    Receive a customized report with prioritized improvement recommendations.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Your Sales Data] --> B[Analysis Tools]
+    B --> C[Pattern Detection]
+    C --> D[Improvement Plan]
+    D --> E[Sales Growth]
+```
+
+<Callout kind="tip">
+  Expect results in `{<2 weeks}` for most analyses, enabling quick implementation.
+</Callout>
+
+Here is a realistic example of analyzing sales data using Python:
+
+<CodeGroup tabs="Python,SQL">
+  ```python
+  import pandas as pd
+
+  df = pd.read_csv('sales_data.csv')
+  monthly_sales = df.groupby('month')['revenue'].sum()
+  low_performers = df[df['conversion_rate'] < 0.05]
+  print(low_performers.head())
+  ```
+  ```sql
+  SELECT 
+    month, 
+    SUM(revenue) as total_revenue,
+    AVG(conversion_rate) as avg_rate
+  FROM sales_data
+  GROUP BY month
+  HAVING avg_rate < 0.05;
+  ```
+</CodeGroup>
+
+## Training Programs
+
+You strengthen your commercial teams through targeted training. Our programs cover sales techniques, negotiation, and customer relationship management.
+
+<Tabs>
+  <Tab title="Beginner Sales" icon="play">
+    Focus on foundational skills for new team members.
+
+    - Prospecting basics
+    - Initial pitch delivery
+    - Objection handling
+  </Tab>
+  <Tab title="Advanced Negotiation" icon="shake-hands">
+    Master deal-closing strategies.
+
+    | Module | Duration | Key Outcome |
+    |--------|----------|-------------|
+    | Value Selling | 2 days | Increase win rates by `{20%}` |
+    | Contract Tactics | 1 day | Reduce sales cycle time |
+    | Follow-up Mastery | 1 day | Boost repeat business |
+  </Tab>
+  <Tab title="Team Leadership" icon="users">
+    Develop leaders for commercial excellence.
+  </Tab>
+</Tabs>
+
+## Commercial Coaching and Tracking
+
+You sustain gains with our commercial coaching. We deploy tracking systems to monitor progress and adjust strategies in real-time.
+
+<Expandable title="Tracking System Setup" default-open="false">
+
+Set up your dashboard with key metrics:
+
+1. Conversion rates
+2. Pipeline velocity
+3. Revenue forecasts
+
+Integrate with your CRM for automated updates.
+
+</Expandable>
+
+<Callout kind="success">
+  Clients see average `{15-25%}` sales uplift within the first quarter.
+</Callout>
+
+## Get Started Today
+
+Engage Alta Estrategia services through these steps:
+
+<Steps>
+  <Step title="Schedule Consultation" icon="calendar">
+    Contact us for a free initial assessment.
+  </Step>
+  <Step title="Select Services" icon="check-circle">
+    Choose from analysis, training, or coaching packages.
+  </Step>
+  <Step title="Launch Partnership" icon="rocket">
+    Begin your transformation with dedicated support.
+  </Step>
+</Steps>

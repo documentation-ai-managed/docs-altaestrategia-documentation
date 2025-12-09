@@ -1,0 +1,113 @@
+---
+title: Welcome to Alta Estrategia
+description: An overview of Alta Estrategia, a leading consulting firm specializing in strategic partnerships through consultancy, training, and commercial coaching to enhance business sales performance.
+---
+
+## Overview
+
+Welcome to Alta Estrategia, your strategic partner in achieving sustainable business growth. We specialize in consultancy, training, and commercial coaching to empower organizations with actionable insights. Our mission focuses on transforming sales performance by identifying inefficiencies and implementing proven strategies tailored to your unique needs.
+
+<Columns cols={3}>
+  <Card title="Strategic Consultancy" icon="target" href="/docs/consultancy">
+    Deep-dive analysis to uncover growth opportunities.
+  </Card>
+  <Card title="Expert Training" icon="graduation-cap" href="/docs/training">
+    Skill-building programs for your sales teams.
+  </Card>
+  <Card title="Commercial Coaching" icon="users" href="/docs/coaching">
+    Personalized guidance for sales excellence.
+  </Card>
+</Columns>
+
+## Core Services
+
+Alta Estrategia delivers three pillar services designed to optimize your sales ecosystem. Choose the right fit for your business challenges.
+
+<Tabs>
+  <Tab title="Sales Analysis" icon="bar-chart-3">
+    Conduct comprehensive reviews of your sales data to pinpoint strengths and weaknesses. We examine metrics like conversion rates and pipeline velocity.
+
+    <CodeGroup tabs="Python,JavaScript">
+      ```python
+      import pandas as pd
+
+      # Load sales data
+      df = pd.read_csv('sales_data.csv')
+      monthly_sales = df.groupby('month')['revenue'].sum()
+      print(monthly_sales.head())
+      ```
+      ```javascript
+      // Analyze sales data
+      const salesData = require('./sales.json');
+      const monthly = salesData.reduce((acc, sale) => {
+        acc[sale.month] = (acc[sale.month] || 0) + sale.revenue;
+        return acc;
+      }, {});
+      console.log(monthly);
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Sales Withdrawal" icon="trending-down">
+    Identify and address sales leakage points, such as lost deals and churn risks. Our process ensures you retain revenue streams effectively.
+  </Tab>
+  <Tab title="Tracking Systems" icon="activity">
+    Implement robust monitoring tools to track sales activities in real-time. Gain visibility into team performance and customer interactions.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Start with a free initial consultation to assess your sales health. Contact us to schedule.
+</Callout>
+
+## Benefits of Partnering with Alta Estrategia
+
+Partner with us to unlock measurable improvements:
+
+| Benefit              | Impact                          |
+|----------------------|---------------------------------|
+| Enhanced Sales Efficiency | Up to `>30%` increase in close rates |
+| Data-Driven Decisions   | Real-time insights via custom dashboards |
+| Skilled Teams           | `>25%` boost in team productivity |
+| Sustainable Growth      | Long-term strategies for scaling |
+
+```mermaid
+graph TD
+    A[Your Business] --> B[Initial Assessment]
+    B --> C[Sales Analysis]
+    C --> D[Custom Strategy]
+    D --> E[Training & Coaching]
+    E --> F[Performance Tracking]
+    F --> A
+```
+
+## Get Started Today
+
+Follow these steps to begin your transformation:
+
+<Steps>
+  <Step title="Schedule Consultation" icon="calendar">
+    Book a discovery call via our contact form.
+  </Step>
+  <Step title="Sales Audit" icon="search">
+    Share your data for our expert review.
+  </Step>
+  <Step title="Strategy Development" icon="lightbulb">
+    Collaborate on your personalized sales plan.
+  </Step>
+  <Step title="Implementation" icon="rocket">
+    Roll out training and tracking systems.
+  </Step>
+</Steps>
+
+<Expandable title="Frequently Asked Questions" default-open="false">
+  ### What industries do you serve?
+  We work with tech, retail, manufacturing, and professional services.
+
+  ### How long does it take to see results?
+  Initial improvements appear within `3-6` months, with full impact in one year.
+
+  ### Is there a minimum commitment?
+  No—start with a single service and scale as needed.
+</Expandable>
+
+Experience the Alta Estrategia difference and elevate your sales performance.

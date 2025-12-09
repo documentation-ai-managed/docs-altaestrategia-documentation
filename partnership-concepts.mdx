@@ -1,0 +1,122 @@
+---
+title: Understanding Strategic Partnerships
+description: Key concepts behind Alta Estrategia's approach to building long-term strategic partnerships for sustainable business success.
+---
+
+## Overview
+
+Alta Estrategia partners with businesses to drive sales growth through targeted consultancy, training, and coaching. You gain insights into sales analysis, withdrawal strategies, and tracking systems that identify improvement areas and craft effective plans. These concepts form the foundation for sustainable success.
+
+<Columns cols={3}>
+  <Card title="Consultancy" icon="zap" href="#">
+    Analyze your sales pipeline to uncover hidden opportunities.
+  </Card>
+  <Card title="Training" icon="book-open" href="#">
+    Build skills that transform your team's performance.
+  </Card>
+  <Card title="Tracking" icon="trending-up" href="#">
+    Measure progress with data-driven metrics.
+  </Card>
+</Columns>
+
+## Principles of Effective Consultancy
+
+Effective consultancy starts with deep analysis of your current sales processes. You identify bottlenecks, such as low conversion rates or inefficient lead qualification.
+
+<Callout kind="tip">
+  Focus on collaborative diagnostics. Involve your team early to ensure buy-in.
+</Callout>
+
+Follow these steps to apply consultancy principles:
+
+<Steps>
+  <Step title="Assess Current State" icon="search">
+    Review sales data from the past 12 months, including win rates and cycle times.
+  </Step>
+  <Step title="Identify Gaps" icon="alert-triangle">
+    Pinpoint areas where performance lags, like `{conversion_rate < 20%}`.
+  </Step>
+  <Step title="Develop Plan" icon="clipboard-list">
+    Create actionable strategies tailored to your business.
+  </Step>
+</Steps>
+
+## Role of Training in Sales Development
+
+Training equips your team with practical skills for sales excellence. Alta Estrategia emphasizes hands-on sessions that address real-world challenges.
+
+<Tabs>
+  <Tab title="New Hires" icon="user-plus">
+    Onboard with foundational techniques:
+
+    ```javascript
+    // Example: Lead scoring function
+    function scoreLead(lead) {
+      let score = 0;
+      if (lead.budget > 50000) score += 30;
+      if (lead.authority === 'decision_maker') score += 25;
+      if (lead.timeline < 90) score += 25;
+      return score > 60 ? 'hot' : 'cold';
+    }
+    ```
+  </Tab>
+  <Tab title="Experienced Reps" icon="star">
+    Advanced coaching on negotiation:
+
+    ```python
+    # Sample objection handling tracker
+    objections = {
+        'price': 'Highlight ROI with case studies',
+        'timing': 'Offer phased implementation'
+    }
+    print(objections['price'])  # Output: Highlight ROI...
+    ```
+  </Tab>
+</Tabs>
+
+## Metrics for Tracking Sales Improvements
+
+Track progress using key performance indicators (KPIs). Alta Estrategia systems provide dashboards for real-time monitoring.
+
+| Metric              | Target          | Description                          |
+|---------------------|-----------------|--------------------------------------|
+| Win Rate            | `{>25%}`       | Percentage of qualified leads closed |
+| Sales Cycle Length  | `{<60 days}`   | Average time from lead to close      |
+| Pipeline Velocity   | `{>1.5x}`      | Speed of deals moving through stages |
+| Revenue per Rep     | `{>$500K}`     | Annual quota attainment              |
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+// Dashboard metric calculator
+const metrics = {
+  winRate: (wins, total) => (wins / total) * 100,
+  cycleLength: deals => deals.reduce((sum, d) => sum + d.days, 0) / deals.length
+};
+console.log(metrics.winRate(45, 180)); // 25%
+```
+```python
+# Metrics analysis script
+def calculate_win_rate(wins, total):
+    return (wins / total) * 100
+
+print(calculate_win_rate(45, 180))  # 25.0
+```
+</CodeGroup>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Tracking Setup" default-open="false">
+    Integrate with your CRM for automated reporting. Use webhooks to sync data:
+
+    ```bash
+    curl -X POST https://api.altaestrategia.com/track \
+      -H "Authorization: Bearer YOUR_TOKEN" \
+      -d '{"metric": "win_rate", "value": 28.5}'
+    ```
+
+    This ensures metrics update in real-time.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Consistent tracking leads to 30%+ sales uplift within six months.
+</Callout>

@@ -1,0 +1,145 @@
+---
+title: Changelog
+description: Version history of updates to Alta Estrategia services, methodologies, and documentation.
+---
+
+## Overview
+
+Alta Estrategia delivers ongoing enhancements to its consulting services, sales analysis tools, training programs, and documentation. You track improvements in sales withdrawal analysis, performance tracking systems, and strategic methodologies here. Review changes to adopt new features that optimize your business sales plans.
+
+<Columns cols={3}>
+  <Card title="Service Updates" icon="zap" href="#services">
+    Latest enhancements to sales analysis and coaching tools.
+  </Card>
+  <Card title="Methodology Changes" icon="settings" href="#methodologies">
+    Refined processes for better strategic outcomes.
+  </Card>
+  <Card title="Documentation" icon="book-open" href="#docs">
+    New guides and revised content for your reference.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Bookmark this page and check monthly for updates that impact your sales tracking implementation.
+</Callout>
+
+## Latest Releases
+
+<Update label="2024-10-20" description="v1.3.0" tags={["feature", "improvement"]}>
+  ## New Features
+
+  - Introduced interactive sales dashboard with real-time withdrawal metrics.
+  - Added API integration for automated sales data ingestion.
+
+  ## Improvements
+
+  - Enhanced sales plan generator with AI-driven recommendations.
+  - Optimized tracking system queries for `<50ms` response times.
+
+  ```javascript
+  // Example: New dashboard API call
+  const salesData = await fetch('/api/v1/sales/dashboard?period=monthly');
+  const metrics = await salesData.json();
+  console.log(`Withdrawals: ${metrics.withdrawals}`);
+  ```
+</Update>
+
+<Update label="2024-09-15" description="v1.2.0" tags={["bugfix", "feature"]}>
+  ## New Features
+
+  - Launched commercial coaching module with personalized training paths.
+  - Integrated detailed sales funnel visualization tools.
+
+  ## Bug Fixes
+
+  - Resolved data sync issues in multi-user tracking environments.
+  - Fixed export errors for sales analysis reports in CSV format.
+
+  <CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Client-side tracking update
+  trackSale({ id: 'SALE123', value: 15000, region: 'EMEA' });
+  ```
+  ```python
+  # Server-side sales tracking
+  sales.track_sale(id="SALE123", value=15000, region="EMEA")
+  ```
+  </CodeGroup>
+</Update>
+
+<Update label="2024-08-10" description="v1.1.0" tags={["feature", "breaking"]}>
+  ## New Features
+
+  - Rolled out baseline sales withdrawal detection algorithm.
+  - Added customizable reporting dashboards for training sessions.
+
+  ## Breaking Changes
+
+  - Updated tracking API endpoints from `/v0` to `/v1`.
+  - Migrated config format to JSON schema v2.
+
+  Review your integrations to ensure compatibility.
+</Update>
+
+## Applying Updates
+
+Follow these steps to integrate the latest changes into your Alta Estrategia workflow.
+
+<Steps>
+  <Step title="Assess Impact" icon="search">
+    Identify affected services in your sales pipeline.
+
+    Use the tags in each release:
+    - `feature`: New capabilities to enable.
+    - `improvement`: Optional performance boosts.
+    - `bugfix`: Critical for stability.
+    - `breaking`: Requires code or config migration.
+  </Step>
+  <Step title="Update Configurations" icon="settings">
+    <Tabs>
+      <Tab title="Dashboard Config" icon="monitor">
+        ```json
+        {
+          "apiVersion": "v1.3.0",
+          "tracking": {
+            "enabled": true,
+            "withdrawals": { "threshold": 0.05 }
+          }
+        }
+        ```
+      </Tab>
+      <Tab title="Training Module" icon="graduation-cap">
+        ```yaml
+        coaching:
+          paths:
+            - name: "Sales Mastery"
+              modules: ["funnel-analysis", "withdrawal-detection"]
+        ```
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Test and Deploy" icon="rocket">
+    Run your sales analysis reports to validate improvements.
+    
+    Contact support@altaestrategia.com for migration assistance.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Full Migration Guide" default-open="false">
+    Detailed instructions for v1.3.0 breaking changes.
+
+    1. Backup existing `/v0` endpoints.
+    2. Update to `/v1/sales/track`.
+    3. Validate with sample data:
+
+    | Endpoint       | Old Path     | New Path          |
+    |----------------|--------------|-------------------|
+    | Sales Track    | `/v0/track`  | `/v1/sales/track` |
+    | Withdrawal Report | `/v0/report` | `/v1/report`     |
+
+    Expect 20% faster processing post-migration.
+  </Expandable>
+</ExpandableGroup>
+
+Stay aligned with these updates to maximize your strategic partnership benefits.
